@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- تنظیم ویوپورت برای موبایل (بسیار مهم برای مقیاس درست) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>شهر می‌کاری</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="forest-bg"></div>
+
+    <header class="top-bar">
+        <div class="score-card">
+            ⭐ <span id="starsCount">0</span>
+        </div>
+
+        <div class="progress-wrap">
+            <div id="progressBar"></div>
+        </div>
+
+        <div class="level-card">
+            مرحله
+            <span id="levelNumber">1</span>
+        </div>
+    </header>
+
+    <main class="game-panel">
+        <h1 class="game-title">🌳 شهر می ،‌کاری (می کاری)</h1>
+
+        <h2 id="question">در حال بارگذاری...</h2>
+
+        <img id="levelImage" src="" alt="تصویر مرحله">
+
+        <!-- ظرف گزینه‌ها (مطابق با نیاز game.js) -->
+        <div id="options"></div>
+
+        <div id="resultBox" style="display:none">
+            <div id="resultText"></div>
+        </div>
+
+        <div class="btn-area">
+            <button id="nextBtn" onclick="nextLevel()" style="display:none">مرحله بعد</button>
+            <button id="retryBtn" onclick="retryLevel()" style="display:none">تلاش دوباره</button>
+        </div>
+    </main>
+
+    <div class="rabbit-box">
+        <div id="rabbitText">سلام دوست من 🌟</div>
+    </div>
+
+    <footer class="bottom-menu">
+        <div>🏠 خانه</div>
+        <div>🗺️ نقشه</div>
+        <div>🏆 مدال</div>
+        <div>🛒 فروشگاه</div>
+    </footer>
+
+    <footer class="designer">
+        طراح: آقای ابوالفضل باقری <br>
+        📞 09045439802
+    </footer>
+
+    <!-- فایل صوتی -->
+    <audio id="bgMusic" loop preload="auto">
+        <source src="sounds/bg-music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- ترتیب صحیح اسکریپت‌ها -->
+    <!-- ابتدا داده‌ها، سپس منطق بازی، سپس اسکریپت‌های کمکی -->
+    <script src="js/levels.js"></script>
+    <script src="js/game.js"></script>
+    <!-- اگر script.js فایل جداگانه‌ای است و کاربرد دارد، اینجا اضافه شود -->
+    <!-- <script src="js/script.js"></script> -->
+<!-- بخش طراح و شماره تماس -->
+
+</body>
+</html>
